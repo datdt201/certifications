@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Claude Certified Architect – Foundations",
+    "issuer": "Anthropic",
+    "issuerKey": "anthropic",
+    "issued": "2026-12-01",
+    "expires": "2027-12-01",
+    "badge": "badges/claude-architect.webp",
+    "verificationUrl": "https://www.credly.com/badges/195d39cb-96ad-44e4-a5d5-810fae2704cc"
+  },
+  {
+    "name": "Claude Certified Associate – Foundations",
+    "issuer": "Anthropic",
+    "issuerKey": "anthropic",
+    "issued": "2026-11-13",
+    "expires": "2027-11-13",
+    "badge": "badges/claude.webp",
+    "verificationUrl": "https://www.credly.com/badges/bc588cc3-e303-4acd-a47c-f914dc223be6"
+  },
+  {
+    "name": "Power Platform Fundamentals",
+    "issuer": "Microsoft",
+    "issuerKey": "microsoft",
+    "issued": "2024-09-27",
+    "expires": null,
+    "badge": "badges/microsoft-fundamentals.svg",
+    "verificationUrl": "https://learn.microsoft.com/en-us/users/datdt201/credentials/6444fc0db4493068"
+  },
+  {
+    "name": "DevOps Engineer Expert",
+    "issuer": "Microsoft",
+    "issuerKey": "microsoft",
+    "issued": "2022-06-27",
+    "expires": "2027-06-28",
+    "badge": "badges/microsoft-expert.svg",
+    "verificationUrl": "https://learn.microsoft.com/en-us/users/datdt201/credentials/a6fae683c6a6d04a"
+  },
+  {
+    "name": "Azure Administrator Associate",
+    "issuer": "Microsoft",
+    "issuerKey": "microsoft",
+    "issued": "2022-06-09",
+    "expires": "2027-06-10",
+    "badge": "badges/microsoft-associate.svg",
+    "verificationUrl": "https://learn.microsoft.com/en-us/users/datdt201/credentials/595469a30c7978b2"
+  },
+  {
+    "name": "Azure Developer Associate",
+    "issuer": "Microsoft",
+    "issuerKey": "microsoft",
+    "issued": "2021-06-30",
+    "expires": "2027-07-01",
+    "badge": "badges/microsoft-associate.svg",
+    "verificationUrl": "https://learn.microsoft.com/en-us/users/datdt201/credentials/5fd6d2cb819c14a3"
+  },
+  {
+    "name": "Agile Certified Practitioner (PMI-ACP®)",
+    "issuer": "PMI",
+    "issuerKey": "pmi",
+    "issued": "2020-12-30",
+    "expires": "2026-12-29",
+    "badge": "badges/pmi-acp.webp",
+    "verificationUrl": "https://www.pmi.org/certifications/certification-resources/registry"
+  },
+  {
+    "name": "AWS Certified Solutions Architect – Professional",
+    "issuer": "Amazon Web Services",
+    "issuerKey": "aws",
+    "issued": "2018-11-09",
+    "expires": "2021-11-09",
+    "badge": "badges/aws-professional.webp",
+    "verificationUrl": "https://cp.certmetrics.com/amazon/en/public/verify/credential/VJPB2DK12B1E1092"
+  },
+  {
+    "name": "AWS Certified Solutions Architect – Associate",
+    "issuer": "Amazon Web Services",
+    "issuerKey": "aws",
+    "issued": "2017-07-28",
+    "expires": "2021-11-09",
+    "badge": "badges/aws-associate.webp",
+    "verificationUrl": "https://cp.certmetrics.com/amazon/en/public/verify/credential/9W8ZVRVCC1RQ1FGY"
+  }
+]
