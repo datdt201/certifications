@@ -46,6 +46,27 @@ sort.addEventListener('change', () => {
   results.textContent = `Sorted by ${sort.selectedOptions[0].textContent}`;
 });
 
+const latest = cards.reduce((newest, card) => {
+  const issueDate = card.querySelector('.grant-date').dateTime;
+  return issueDate > newest.querySelector('.grant-date').dateTime ? card : newest;
+});
+const feature = document.querySelector('.feature');
+const title = latest.querySelector('h3').textContent;
+feature.querySelector('h2').textContent = title;
+feature.querySelector('.feature-issuer').textContent = latest.querySelector('.issuer').textContent;
+feature.querySelector('.grant-date').replaceWith(latest.querySelector('.grant-date').cloneNode(true));
+feature.querySelector('.expiration').replaceWith(latest.querySelector('.expiration').cloneNode(true));
+const featureBadge = feature.querySelector('img');
+featureBadge.src = latest.querySelector('.card-badge').src;
+featureBadge.alt = title + ' badge';
+const verification = latest.querySelector('a');
+const featureLink = feature.querySelector('.verify');
+if (verification) {
+  featureLink.href = verification.href;
+} else {
+  featureLink.hidden = true;
+}
+
 const today = new Date();
 today.setHours(0, 0, 0, 0);
 
